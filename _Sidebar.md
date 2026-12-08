@@ -19,6 +19,7 @@
 - [TSANET_WEBHOOK_DELETE](Error-TSANET_WEBHOOK_DELETE)
 
 **More help**
+- [Using an AI Assistant](Using-an-AI-Assistant)
 - [Problems With No Error Row](Problems-With-No-Error-Row)
 - [Capturing a Debug Log](Capturing-a-Debug-Log)
 - [Case Study: Errors After an Upgrade](Case-Study-Errors-After-an-Upgrade)

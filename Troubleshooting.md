@@ -10,7 +10,7 @@ Most problems with TSANet Connect leave a record in the package's error log, the
 4. **Open the page for each Context that is still appearing**, using the table below. Each page shows what the row looks like, what it means, how to fix it and how to confirm the fix.
 5. **Confirm the fix by the result, not only by the errors stopping.** Some problems stop logging errors without being fixed. Each error page says what a working result looks like.
 
-If nothing is logged but something is still wrong, see [Problems With No Error Row](Problems-With-No-Error-Row). If you are stuck, see [Reporting an Issue to TSANet](Reporting-an-Issue-to-TSANet).
+To work through this with an AI assistant, load TSANet's skill for the app: see [Using an AI Assistant](Using-an-AI-Assistant). If nothing is logged but something is still wrong, see [Problems With No Error Row](Problems-With-No-Error-Row). If you are stuck, see [Reporting an Issue to TSANet](Reporting-an-Issue-to-TSANet).
 
 ## Errors by Context
 
