@@ -17,6 +17,7 @@ If nothing is logged but something is still wrong, see [Problems With No Error R
 | Context | Typical message | What it usually means | Page |
 |---|---|---|---|
 | `TSANET_NOTE_FEED_ITEM_ERROR` | No access to entity | Partner notes sync but can't be posted to the Case feed | [Open](Error-TSANET_NOTE_FEED_ITEM_ERROR) |
+| `TSANET_NOTE_FEED_ITEM_MAPPING_ERROR` | Error while parsing Rich Text Content... | A note with styled HTML couldn't be posted to the Case feed (known 2.14.0 issue) | [Open](Error-TSANET_NOTE_FEED_ITEM_MAPPING_ERROR) |
 | `TSANET_WEBHOOK_QUEUEABLE` | TSANet Connect is not configured... | An old 2.13 webhook is still subscribed, or the credential isn't usable | [Open](Error-TSANET_WEBHOOK_QUEUEABLE) |
 | Any (often `TSANET_QUEUEABLE_JOB_ERROR` or `TSANET_WEBHOOK_QUEUEABLE`) | You don't have read permissions on the User External Credential object | The user making the call is missing a permission set | [Open](Error-User-External-Credential-Permission) |
 | `SEARCH_TSANET_COMPANIES` | We couldn't access the credential(s)... | An agent can't search for partner companies | [Open](Error-SEARCH_TSANET_COMPANIES) |
