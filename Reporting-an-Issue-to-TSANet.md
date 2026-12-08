@@ -15,7 +15,7 @@ If the pages in this wiki don't solve the problem, send TSANet the information b
 4. **The error summary:** the output of the summary query in [Reading the Error Log](Reading-the-Error-Log), with first and last seen for each Context.
 5. **One full row for each Context that is still happening:** Created Date, Created By (the type of user is enough: integration user, agent, Site guest user), Context, Type, Error Message and Stack Trace.
 6. **Your time zone**, if the times come from an export or a list view.
-7. **Results of [Diagnostic Queries](Diagnostic-Queries) 1 to 6.**
+7. **Results of [Diagnostic Queries](Diagnostic-Queries) 1 to 6**, and 8 for feed post errors.
 8. **What changed recently:** an upgrade, a sandbox refresh, new users, permission changes.
 9. **A debug log**, if you captured one ([Capturing a Debug Log](Capturing-a-Debug-Log)), with the time of the error row it matches.
 

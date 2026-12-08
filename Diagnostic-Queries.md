@@ -73,8 +73,21 @@ ORDER BY CreatedDate
 
 **Expect:** one active webhook whose Callback URL starts with your My Domain URL (Setup, My Domain) and ends with `/services/apexrest/tsanetconnect/webhook`. A record whose Callback URL is a Salesforce Site domain is a leftover from 2.13; see [TSANET_WEBHOOK_QUEUEABLE](Error-TSANET_WEBHOOK_QUEUEABLE) to remove it.
 
+## 8. Can it see a specific Case?
+
+Run this for a Case linked to a collaboration case where the feed post failed. Use the integration user's Id from query 1 and the Case Id.
+
+```sql
+SELECT RecordId, HasReadAccess, HasEditAccess
+FROM UserRecordAccess
+WHERE UserId = '<integration user Id>' AND RecordId = '<Case Id>'
+```
+
+**Expect:** `HasReadAccess` true. If it is false, the integration user can't see that Case, usually because Case sharing is Private and no sharing rule includes it. See [TSANET_NOTE_FEED_ITEM_ERROR](Error-TSANET_NOTE_FEED_ITEM_ERROR), step 4.
+
 ## Checks you do in Setup
 
 - **Named Credential:** in Setup, Named Credentials, External Credentials, open the TSANet external credential. The `TSANetApp` principal should show Authentication Status **Configured** ([Package Configuration, 2.1](https://tsanet.gitbook.io/connect/documentation/salesforce-app/installation-guide/package-configuration)).
 - **External Client App:** Client Credentials flow enabled, and Run As set to the integration user ([Package Configuration, 3.2](https://tsanet.gitbook.io/connect/documentation/salesforce-app/installation-guide/package-configuration)).
+- **Case sharing:** Setup, Sharing Settings, the default internal access for Case. If it is Private, check that a sharing rule gives the integration user access to the Cases it posts to.
 - **Partner search:** as an agent with the `TSANet Connect Permissions (Employee)` permission set, open a Case and search for a partner company. Results mean calls from Salesforce to TSANet work for that user.
